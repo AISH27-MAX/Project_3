@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudPulse — Pricing Plans</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="pricing-page">
+    <section class="pricing-section" aria-labelledby="pricing-heading">
+      <div class="pricing-header">
+        <p class="eyebrow">Simple, Transparent Pricing</p>
+        <h2 id="pricing-heading">Choose the plan that fits your workflow</h2>
+        <p class="subtitle">
+          Switch between monthly and yearly billing. Yearly plans save roughly 20%.
+        </p>
+
+        <div class="billing-toggle" role="group" aria-label="Billing period">
+          <button
+            type="button"
+            id="monthly"
+            class="toggle-btn active"
+            aria-pressed="true"
+          >
+            Monthly
+          </button>
+          <button
+            type="button"
+            id="yearly"
+            class="toggle-btn"
+            aria-pressed="false"
+          >
+            Yearly <span class="save-badge">Save 20%</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Starter Plan -->
+        <article class="card" aria-labelledby="plan-starter">
+          <div class="card-top">
+            <h3 id="plan-starter" class="plan-name">Starter</h3>
+            <p class="plan-desc">For solo builders getting a project off the ground.</p>
+            <div class="price-row">
+              <span class="currency">$</span>
+              <span class="price" data-monthly="15" data-yearly="144">15</span>
+              <span class="unit">per month</span>
+            </div>
+          </div>
+
+          <ul class="features">
+            <li>Up to 3 active projects</li>
+            <li>10 GB cloud storage</li>
+            <li>Standard SSL &amp; daily backups</li>
+            <li>Email support within 48 hours</li>
+            <li>Basic usage analytics</li>
+          </ul>
+
+          <a href="#checkout-starter" class="cta-btn cta-secondary">Start with Starter</a>
+        </article>
+
+        <!-- Pro Plan (Popular) -->
+        <article class="card card-popular" aria-labelledby="plan-pro">
+          <div class="ribbon" aria-label="Most popular plan">Popular</div>
+          <div class="card-top">
+            <h3 id="plan-pro" class="plan-name">Pro</h3>
+            <p class="plan-desc">For growing creators and teams shipping weekly.</p>
+            <div class="price-row">
+              <span class="currency">$</span>
+              <span class="price" data-monthly="39" data-yearly="374">39</span>
+              <span class="unit">per month</span>
+            </div>
+          </div>
+
+          <ul class="features">
+            <li>Unlimited active projects</li>
+            <li>100 GB cloud storage</li>
+            <li>Custom domains &amp; staging previews</li>
+            <li>Priority chat &amp; email support</li>
+            <li>Real-time performance insights</li>
+          </ul>
+
+          <a href="#checkout-pro" class="cta-btn cta-primary">Choose Pro</a>
+        </article>
+
+        <!-- Team Plan -->
+        <article class="card" aria-labelledby="plan-team">
+          <div class="card-top">
+            <h3 id="plan-team" class="plan-name">Team</h3>
+            <p class="plan-desc">For collaborative organizations needing scale &amp; control.</p>
+            <div class="price-row">
+              <span class="currency">$</span>
+              <span class="price" data-monthly="79" data-yearly="758">79</span>
+              <span class="unit">per month</span>
+            </div>
+          </div>
+
+          <ul class="features">
+            <li>Everything in Pro for up to 15 seats</li>
+            <li>1 TB shared workspace storage</li>
+            <li>Role-based permissions &amp; audit logs</li>
+            <li>Dedicated onboarding &amp; SLA support</li>
+            <li>API webhooks &amp; team exports</li>
+          </ul>
+
+          <a href="#checkout-team" class="cta-btn cta-secondary">Contact for Team</a>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
